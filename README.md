@@ -1,3 +1,4 @@
+[![Review Assignment Due Date](https://classroom.github.com/assets/deadline-readme-button-22041afd0340ce965d47ae6ef1cefeee28c7c493a6346c4f15d667ab976d596c.svg)](https://classroom.github.com/a/4wCuUfX4)
 # Week 2: Build a Prediction Market (Mini Polymarket)
 
 Welcome to Week 2! You've spent Week 0 and Week 1 learning the fundamentals of blockchain and writing your first smart contracts. Now it's time for your **first real dApp project**  a fully functional, on-chain **Prediction Market**.
