@@ -1,0 +1,82 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-base-50 text-base-900 dark:bg-base-900 dark:text-base-50;
+    @apply font-body antialiased transition-colors duration-300;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    @apply font-display;
+  }
+
+  ::selection {
+    @apply bg-accent-400/40;
+  }
+
+  /* Visible keyboard focus states for accessibility */
+  a:focus-visible,
+  button:focus-visible,
+  input:focus-visible,
+  select:focus-visible,
+  textarea:focus-visible {
+    outline: 2px solid #6c5ce7;
+    outline-offset: 2px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+}
+
+@layer components {
+  .card {
+    @apply rounded-2xl border border-base-100 bg-white shadow-card transition-colors duration-300;
+    @apply dark:border-base-800 dark:bg-base-800 dark:shadow-card-dark;
+  }
+
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl px-4 py-2.5 text-sm font-semibold;
+    @apply transition-all duration-200 disabled:cursor-not-allowed disabled:opacity-50;
+  }
+
+  .btn-primary {
+    @apply btn bg-gradient-to-br from-accent-500 to-accent-700 text-white shadow-glow;
+    @apply hover:from-accent-400 hover:to-accent-600 active:scale-[0.98];
+  }
+
+  .btn-secondary {
+    @apply btn border border-base-200 bg-white text-base-900 hover:bg-base-50;
+    @apply dark:border-base-800 dark:bg-base-900 dark:text-base-50 dark:hover:bg-base-800;
+  }
+
+  .btn-ghost {
+    @apply btn bg-transparent hover:bg-base-100 dark:hover:bg-base-800;
+  }
+
+  .input {
+    @apply w-full rounded-xl border border-base-200 bg-white px-4 py-2.5 text-sm;
+    @apply placeholder:text-base-200 focus:border-accent-500;
+    @apply dark:border-base-800 dark:bg-base-900 dark:text-base-50;
+  }
+
+  .badge {
+    @apply inline-flex items-center gap-1 rounded-full px-2.5 py-1 text-xs font-semibold;
+  }
+}
